@@ -36,3 +36,7 @@ npm run dev        # http://localhost:3000
 ## License
 
 MIT © Eslam Raafat
+
+---
+
+Built by [Eslam Raafat](https://new-portfolio-ashy-xi.vercel.app), freelance frontend developer in Egypt.

@@ -68,7 +68,7 @@ export async function Footer() {
           </ul>
         </div>
         <p className="mt-4 text-xs text-white/40">
-          {t(bi("تطوير وتشغيل: لا توجد جهة مشرفة — هذا مشروع تجريبي.", "Developed & operated: no supervising body — this is a demo project."))}
+          {t(bi("تطوير وتشغيل: لا توجد جهة مشرفة — هذا مشروع تجريبي.", "Developed & operated: no supervising body — this is a demo project."))} <a href="https://new-portfolio-ashy-xi.vercel.app" rel="author" target="_blank" className="underline underline-offset-4 hover:text-white"><bdi dir="ltr">Built by Eslam Raafat</bdi></a>
         </p>
       </div>
     </footer>
